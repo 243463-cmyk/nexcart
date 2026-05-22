@@ -1,0 +1,17 @@
+{
+  "name": "nexcart-ecommerce",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Full-stack e-commerce starter with NestJS, MongoDB, and React.",
+  "scripts": {
+    "install:all": "npm install --workspaces",
+    "dev": "node scripts/dev.mjs",
+    "dev:backend": "npm run dev --workspace backend",
+    "dev:frontend": "npm run dev --workspace frontend",
+    "build": "npm run build --workspace backend && npm run build --workspace frontend"
+  },
+  "workspaces": [
+    "backend",
+    "frontend"
+  ]
+}
